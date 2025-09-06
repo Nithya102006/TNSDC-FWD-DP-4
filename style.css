@@ -1,0 +1,183 @@
+body {
+
+  font-family: "Poppins", sans-serif;
+
+  margin: 0;
+
+  background: #0f172a;
+
+  color: #f1f5f9;
+
+}
+
+header {
+
+  text-align: center;
+
+  padding: 30px;
+
+}
+
+h1.glow {
+
+  font-size: 2.8rem;
+
+  color: #f9a8d4;
+
+  text-shadow: 0 0 10px #f472b6, 0 0 20px #ec4899;
+
+  animation: glow 2s infinite alternate;
+
+}
+
+#tagline {
+
+  font-size: 1.2rem;
+
+  color: #94a3b8;
+
+  margin-top: 10px;
+
+  min-height: 25px;
+
+}
+
+.card {
+
+  background: rgba(255,255,255,0.05);
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  max-width: 600px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+  transition: transform 0.3s ease;
+
+}
+
+.card:hover {
+
+  transform: scale(1.03);
+
+}
+
+h2 {
+
+  color: #38bdf8;
+
+}
+
+.skills-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 10px;
+
+  margin-top: 10px;
+
+}
+
+.skills-grid span {
+
+  background: rgba(255,255,255,0.08);
+
+  padding: 8px 12px;
+
+  border-radius: 8px;
+
+  display: inline-block;
+
+}
+
+ul {
+
+  padding: 0;
+
+  list-style: none;
+
+}
+
+li {
+
+  margin-bottom: 8px;
+
+}
+
+li::before {
+
+  content: "🌟 ";
+
+}
+
+button {
+
+  display: block;
+
+  margin: 15px auto;
+
+  padding: 12px 25px;
+
+  background: linear-gradient(90deg, #ec4899, #8b5cf6);
+
+  border: none;
+
+  border-radius: 10px;
+
+  color: white;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: transform 0.3s;
+
+}
+
+button:hover {
+
+  transform: scale(1.1);
+
+}
+
+footer {
+
+  text-align: center;
+
+  margin: 30px 0;
+
+  color: #64748b;
+
+  font-size: 0.9rem;
+
+}
+
+/* Animations */
+
+@keyframes glow {
+
+  from { text-shadow: 0 0 10px #f472b6; }
+
+  to { text-shadow: 0 0 25px #ec4899, 0 0 35px #8b5cf6; }
+
+}
+
+.fade {
+
+  animation: fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp {
+
+  from { opacity: 0; transform: translateY(30px); }
+
+  to { opacity: 1; transform: translateY(0); }
+
+}
